@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>Assessment Form</title></head>
+<body>
+  <h2>Customer Assessment Form</h2>
+  <form action="/submit" method="post">
+    <label>Customer Name:</label><input type="text" name="cust_name" required><br>
+    <label>Mobile:</label><input type="text" name="mobile" required><br>
+    <label>Email:</label><input type="email" name="email"><br>
+    <label>Profile:</label>
+      <select name="profile">
+        <option value="Salaried">Salaried Professional</option>
+        <option value="BusinessOwner">Business Owner</option>
+      </select><br>
+
+    <!-- add the rest of your fields here: DOB, Age, Salary, etc -->
+
+    <button type="submit">Submit</button>
+  </form>
+  <a href="/logout">Logout</a>
+</body>
+</html>
